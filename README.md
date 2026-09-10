@@ -2,6 +2,8 @@
 
 Aplicación de consola en C# que simula el flujo de stock, ventas y cobro de un pequeño comercio, con tres roles de usuario distintos. Desarrollado como proyecto académico individual para aplicar conceptos de programación orientada a objetos (herencia, abstracción y encapsulamiento) a un caso de negocio real.
 
+Proyecto realizado para la materia de Teoría de los Lenguajes y algoritmos
+
 ## Descripción General
 
 El sistema soporta tres roles, cada uno con su propio menú y permisos:
