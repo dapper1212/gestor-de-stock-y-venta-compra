@@ -61,14 +61,6 @@ Este proyecto me ayudó a aplicar y reforzar:
 - Estructuración de una aplicación de consola multi-rol basada en menús, en C#
 - Validación de datos y programación defensiva en un contexto de CLI
 
-## Posibles Mejoras
-
-- Reemplazar las matrices/arrays por clases de modelo propias (por ejemplo, una clase `Producto` en lugar de `int[,]`)
-- Agregar persistencia de datos (SQL Server o un sistema basado en archivos)
-- Incorporar una interfaz gráfica o web
-- Agregar tests unitarios para la lógica de descuentos/aumentos
-- Refactorizar las reglas de descuento hacia una estructura más mantenible, basada en datos
-
 ## Autor
 
 Pablo Li — Estudiante de Sistemas de Información en la Universidad de Buenos Aires (UBA)
